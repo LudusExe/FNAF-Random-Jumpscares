@@ -13,4 +13,4 @@ Jumpscare intervals, animation speed and sound volume can be modified through mi
 ## Disclaimer
 
 All characters, items, and rights referenced from **Five Nights at Freddy** are the property of Scott Cawton.  
-This texture pack is a non-commercial fan project and is not affiliated with or endorsed by Scott Cawton.
+This mod is a non-commercial fan project and is not affiliated with or endorsed by Scott Cawton.
