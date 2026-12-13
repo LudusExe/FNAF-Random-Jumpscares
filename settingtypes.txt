@@ -1,0 +1,5 @@
+random_jumpscare.enabled (Enable random jumpscares) bool true
+random_jumpscare.min_interval (Minimum interval in seconds) int 300 30 86400
+random_jumpscare.max_interval (Maximum interval in seconds) int 600 30 86400
+random_jumpscare.frame_time (Seconds per animation frame) float 0.08 0.03 1.0
+random_jumpscare.sound_gain (Jumpscare sound volume) float 0.8 0.0 1.0
