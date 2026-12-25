@@ -1,1 +1,0 @@
-The texture and audio files are not original works by the author of this mod. They are not licensed under the GNU GPL-3.0-only, and this file does not grant any permissions regarding the media nor does it supersede the terms of their respective rights holders.
