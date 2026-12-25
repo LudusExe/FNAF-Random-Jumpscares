@@ -1,3 +1,11 @@
+# Media rights notice
+
+The image and audio files in `textures/` and `sounds/` are third-party media and are not original works. They are not covered by the GNU GPL version 3.0 license for the mod code. This notice does not grant a license or permission to copy, modify, redistribute, or use those media.
+
+The files include Five Nights at Freddy's character images and audio. All rights remain with their respective rights holders; any required permission must be obtained from those holders.
+
+
+--------------------------------------------------------------------
 GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
